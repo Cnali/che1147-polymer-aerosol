@@ -1,0 +1,6 @@
+Model,All 8 inputs,With wt% and psi,With wt% and psi better in,p-value
+Baseline: N/N0,0.1551,0.1551,0 of 20,
+Baseline: Dp,23.6583,23.6583,0 of 20,
+Ridge: N/N0,0.1296,0.1423,10 of 20,0.5958
+RF + physics: N/N0,0.1296,0.1284,9 of 20,0.9854
+RF + physics: Dp,21.3917,21.5255,11 of 20,0.9854

@@ -1,0 +1,6 @@
+Model,All 8 inputs,Without polymer,Without polymer better in,p-value
+Baseline: N/N0,0.1551,0.1551,0 of 20,
+Baseline: Dp,23.6583,23.6583,0 of 20,
+Ridge: N/N0,0.1296,0.1644,4 of 20,0.0064
+RF + physics: N/N0,0.1296,0.1625,6 of 20,0.0037
+RF + physics: Dp,21.3917,24.4203,7 of 20,0.0362

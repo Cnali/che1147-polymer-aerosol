@@ -1,0 +1,9 @@
+,Correction to decay,Correction to growth
+D0_nm,0.1771,0.2621
+elapsed_min,0.1849,0.2127
+initial_std_Dp_nm,0.2042,0.1798
+log10_N0,0.1706,0.1019
+polymer_PET,0.0143,0.0362
+polymer_PS,0.0093,0.0089
+polymer_PVC,0.2081,0.1117
+solution_flow_mL_min,0.0314,0.0866

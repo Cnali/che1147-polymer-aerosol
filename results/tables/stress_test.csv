@@ -1,0 +1,7 @@
+model,N/N0 MAE after 20 min,Dp (nm) MAE after 20 min
+Physics baseline,0.0967,30.1853
+Square-root growth law,,26.6995
+Ridge regression,0.0700,36.3312
+Random forest,0.1616,39.4047
+Random forest + physics,0.0910,23.4859
+Gaussian process + physics,0.0989,22.5980

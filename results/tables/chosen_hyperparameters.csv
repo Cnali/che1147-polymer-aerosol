@@ -1,0 +1,6 @@
+outer round,ridge N/N0 alpha,ridge growth alpha,RF N/N0 leaf,RF N/N0 max_features,RF Dp leaf,RF Dp max_features,RF+physics N/N0 leaf,RF+physics N/N0 max_features,RF+physics Dp leaf,RF+physics Dp max_features
+1,31.622776601683793,1000.0,20,1.0,5,1.0,10,0.5,10,1.0
+2,31.622776601683793,1.0,20,1.0,3,0.5,5,0.5,3,0.5
+3,31.622776601683793,31.622776601683793,5,0.5,5,0.5,10,0.5,10,0.5
+4,31.622776601683793,31.622776601683793,5,0.5,5,0.5,5,1.0,1,0.5
+5,31.622776601683793,0.001,1,0.5,1,0.5,10,0.5,3,0.5

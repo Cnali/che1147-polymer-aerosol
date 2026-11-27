@@ -1,0 +1,10 @@
+Quantity,Model,Mean MAE,Wins,p-value
+N/N0,Ridge regression,0.1296,12 of 20,0.2455
+N/N0,Random forest,0.1408,11 of 20,0.4091
+N/N0,Random forest + physics,0.1296,13 of 20,0.1429
+N/N0,Gaussian process + physics,0.1621,8 of 20,0.7012
+Dp (nm),Ridge regression,23.2969,12 of 20,0.8695
+Dp (nm),Random forest,21.5357,13 of 20,0.0897
+Dp (nm),Random forest + physics,21.3917,9 of 20,0.2943
+Dp (nm),Gaussian process + physics,21.6179,11 of 20,0.3884
+N/N0,RF + physics vs ridge,0.1296,12 of 20,0.8983

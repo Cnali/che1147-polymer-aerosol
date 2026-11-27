@@ -1,0 +1,7 @@
+,Correction to decay,Correction to decay,Correction to decay,Correction to decay,Correction to growth,Correction to growth,Correction to growth,Correction to growth
+,all runs,PET,PS,PVC,all runs,PET,PS,PVC
+solution_flow_mL_min,0.4388,0.5468,0.7009,-0.0412,0.3484,0.5094,0.7134,0.3563
+elapsed_min,0.3632,0.5902,0.6186,-0.2359,0.9289,0.9349,0.9112,0.9567
+log10_N0,-0.6451,-0.5625,-0.5518,0.0905,-0.5899,-0.2343,-0.5346,-0.6234
+D0_nm,0.8982,0.8803,0.8724,0.8929,-0.9005,-0.9104,-0.4668,-0.8524
+initial_std_Dp_nm,0.4104,0.4094,-0.1596,0.8537,-0.5782,-0.8573,-0.2620,-0.4022

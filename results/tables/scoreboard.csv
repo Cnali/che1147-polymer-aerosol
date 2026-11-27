@@ -1,0 +1,7 @@
+Model,N/N0 MAE,N/N0 RMSE,Dp (nm) MAE,Dp (nm) RMSE
+Physics baseline,0.1551,0.1753,23.6583,26.7847
+Square-root growth law,,,23.0757,26.5276
+Ridge regression,0.1296,0.1560,23.2969,26.9228
+Random forest,0.1408,0.1637,21.5357,24.7513
+Random forest + physics,0.1296,0.1516,21.3917,24.3252
+Gaussian process + physics,0.1621,0.1870,21.6179,24.6205

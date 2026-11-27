@@ -1,0 +1,6 @@
+Model,Trained on all 20,Trained without the 6,Trained without the 6 better in,p-value
+Baseline: N/N0,0.1353,0.1233,10 of 14,0.0295
+Baseline: Dp,24.4703,23.8898,7 of 14,0.6698
+Ridge: N/N0,0.0931,0.0963,10 of 14,0.4263
+RF + physics: N/N0,0.0966,0.0941,9 of 14,0.6257
+RF + physics: Dp,21.8892,23.5316,7 of 14,0.7148
